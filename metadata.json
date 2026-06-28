@@ -1,0 +1,6 @@
+{
+  "name": "कलाkriti A Art",
+  "description": "Transforming Imagination Into Timeless Art. Handmade Paintings, Portrait Sketches, Fabric painting, Canvas Paintings, Random Gallery, and Creative Wall Decor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
